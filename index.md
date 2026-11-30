@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: 61ahmet61
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Ahmet Faik YILMAZ 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/61ahmet61/61ahmet61.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmet-faik-y%C4%B1lmaz-2aa6642bb/) · yahmetfaik88@gmail.com
 
 ---
 
@@ -27,7 +27,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+
 
 ---
 
@@ -50,6 +50,5 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+
